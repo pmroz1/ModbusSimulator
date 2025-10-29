@@ -1,0 +1,14 @@
+D:\Workspace\Modbus\ModbusGenerator\bin\Debug\net8.0\ModbusGenerator.exe
+D:\Workspace\Modbus\ModbusGenerator\bin\Debug\net8.0\ModbusGenerator.deps.json
+D:\Workspace\Modbus\ModbusGenerator\bin\Debug\net8.0\ModbusGenerator.runtimeconfig.json
+D:\Workspace\Modbus\ModbusGenerator\bin\Debug\net8.0\ModbusGenerator.dll
+D:\Workspace\Modbus\ModbusGenerator\bin\Debug\net8.0\ModbusGenerator.pdb
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.AssemblyInfoInputs.cache
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.AssemblyInfo.cs
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.csproj.CoreCompileInputs.cache
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.dll
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\refint\ModbusGenerator.dll
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.pdb
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ModbusGenerator.genruntimeconfig.cache
+D:\Workspace\Modbus\ModbusGenerator\obj\Debug\net8.0\ref\ModbusGenerator.dll

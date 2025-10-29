@@ -1,0 +1,14 @@
+D:\Workspace\Modbus\ModbusReader\bin\Debug\net8.0\ModbusReader.exe
+D:\Workspace\Modbus\ModbusReader\bin\Debug\net8.0\ModbusReader.deps.json
+D:\Workspace\Modbus\ModbusReader\bin\Debug\net8.0\ModbusReader.runtimeconfig.json
+D:\Workspace\Modbus\ModbusReader\bin\Debug\net8.0\ModbusReader.dll
+D:\Workspace\Modbus\ModbusReader\bin\Debug\net8.0\ModbusReader.pdb
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.AssemblyInfoInputs.cache
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.AssemblyInfo.cs
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.csproj.CoreCompileInputs.cache
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.dll
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\refint\ModbusReader.dll
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.pdb
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ModbusReader.genruntimeconfig.cache
+D:\Workspace\Modbus\ModbusReader\obj\Debug\net8.0\ref\ModbusReader.dll
